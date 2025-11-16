@@ -7,6 +7,7 @@
 ---
 
 ### 🧩 Recent Projects
+- [json-tools v0.2.0](https://github.com/Idonotes9/json-tools/releases/tag/v0.2.0) — Extended JSON CLI: schema validation, improved argument parsing, enhanced tests.
 - [json-tools v0.1.0](https://github.com/Idonotes9/json-tools/releases/tag/v0.1.0) — Minimal yet powerful CLI utility for working with JSON files.  
 - [quick-tools](https://github.com/Idonotes9/quick-tools) — Tiny scripts for text and CSV files.
 
